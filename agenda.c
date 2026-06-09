@@ -1,4 +1,4 @@
-anclude <stdio.h>
+#include <stdio.h>
 
 int menu, inicioMenu;
 
