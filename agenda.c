@@ -1,6 +1,6 @@
-anclude <stdio.h>
+#include <stdio.h>
 
-int menu, inicioMenu;
+int menu, ;
 
 void menuInicial() {
     do {
@@ -10,7 +10,7 @@ void menuInicial() {
         printf("4 - Excluir contato\n");
         printf("5 – Sair\n");
         printf("Digite uma opção: ");
-        scanf("%i", menu);
+        scanf("%i", &menu);
     
         switch (menu) {
             
